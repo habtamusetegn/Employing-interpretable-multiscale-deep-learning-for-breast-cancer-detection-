@@ -1,2 +1,1 @@
-# Employing-interpretable-multiscale-deep-learning-for-breast-cancer-detection-
-In this project, we develop an interpretable multiscale deep learning model that learns diagnostic features from medical imaging data (histopathology/whole-slide images) at multiple spatial scales. 
+In this project, we develop an interpretable multiscale deep learning model that learns diagnostic features from medical imaging data (histopathology/whole-slide images) at multiple spatial scales. The model is trained and evaluated using a breast cancer dataset from Ethiopia, and explainable AI methods are applied to highlight the image regions/features driving each prediction, making the results transparent and clinically actionable.
